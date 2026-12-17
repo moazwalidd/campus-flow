@@ -1,0 +1,159 @@
+{
+  "profile": {
+    "name": "Ahmed Ali",
+    "email": "ahmed.ali@university.edu",
+    "university": "Faculty of Computers and Information",
+    "major": "Computer Science",
+    "academicYear": "4th Year",
+    "bio": "CS student who likes building web apps and staying organized."
+  },
+  "courses": [
+    {
+      "id": 1,
+      "name": "Human-Computer Interaction",
+      "code": "CS401",
+      "instructor": "Dr. Sara Mahmoud",
+      "description": "Principles of user-centered design, usability evaluation, and building interactive interfaces with React."
+    },
+    {
+      "id": 2,
+      "name": "Compiler Design",
+      "code": "CS402",
+      "instructor": "Dr. Mohamed Adel",
+      "description": "Lexical analysis, parsing, semantic analysis and code generation."
+    },
+    {
+      "id": 3,
+      "name": "Parallel Programming",
+      "code": "CS403",
+      "instructor": "Dr. Omar Khaled",
+      "description": "Parallel computing models, MPI, OpenMP and performance analysis."
+    },
+    {
+      "id": 4,
+      "name": "Embedded Systems",
+      "code": "CS404",
+      "instructor": "Dr. Hany Fathy",
+      "description": "Microcontrollers, sensors, actuators and real-time programming with Arduino."
+    },
+    {
+      "id": 5,
+      "name": "Robotics",
+      "code": "CS405",
+      "instructor": "Dr. Nour Hassan",
+      "description": "Robot kinematics, motion planning and control."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Build Campus Flow React project",
+      "description": "Implement all pages, CRUD, search/filter/sort and API integration.",
+      "courseId": 1,
+      "dueDate": "2026-12-19",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-17T09:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Usability evaluation report",
+      "description": "Run a heuristic evaluation on a chosen website and write the report.",
+      "courseId": 1,
+      "dueDate": "2026-12-28",
+      "priority": "Medium",
+      "status": "To Do",
+      "createdAt": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Lexer phase (JavaCC)",
+      "description": "Define the tokens and build the lexical analyzer.",
+      "courseId": 2,
+      "dueDate": "2026-12-10",
+      "priority": "High",
+      "status": "Completed",
+      "createdAt": "2026-11-25T08:00:00.000Z",
+      "updatedAt": "2026-12-09T20:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Parser phase",
+      "description": "Write the grammar rules and test the parser on sample programs.",
+      "courseId": 2,
+      "dueDate": "2026-12-22",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-12-10T09:00:00.000Z",
+      "updatedAt": "2026-12-16T18:40:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "MPI matrix multiplication",
+      "description": "Implement parallel matrix multiplication and compare speedup.",
+      "courseId": 3,
+      "dueDate": "2026-12-15",
+      "priority": "Medium",
+      "status": "To Do",
+      "createdAt": "2026-12-02T14:00:00.000Z",
+      "updatedAt": "2026-12-02T14:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Read chapter 4: OpenMP",
+      "description": "",
+      "courseId": 3,
+      "dueDate": "2027-01-05",
+      "priority": "Low",
+      "status": "To Do",
+      "createdAt": "2026-12-12T11:00:00.000Z",
+      "updatedAt": "2026-12-12T11:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Traffic light project in Tinkercad",
+      "description": "Build and simulate a traffic light system using Arduino.",
+      "courseId": 4,
+      "dueDate": "2026-12-14",
+      "priority": "Medium",
+      "status": "Completed",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-13T21:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Ultrasonic sensor lab",
+      "description": "Measure distance with an ultrasonic sensor and show it on an LCD.",
+      "courseId": 4,
+      "dueDate": "2026-12-24",
+      "priority": "Medium",
+      "status": "To Do",
+      "createdAt": "2026-12-14T10:00:00.000Z",
+      "updatedAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Forward kinematics sheet",
+      "description": "Solve the forward kinematics problems for a 3-DOF arm.",
+      "courseId": 5,
+      "dueDate": "2026-12-20",
+      "priority": "High",
+      "status": "To Do",
+      "createdAt": "2026-12-11T13:00:00.000Z",
+      "updatedAt": "2026-12-14T13:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Revise for the final exam",
+      "description": "Go over all lectures and previous exams.",
+      "courseId": 5,
+      "dueDate": "2027-01-10",
+      "priority": "Low",
+      "status": "To Do",
+      "createdAt": "2026-12-15T09:00:00.000Z",
+      "updatedAt": "2026-12-15T09:00:00.000Z"
+    }
+  ]
+}
